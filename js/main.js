@@ -119,7 +119,7 @@ vb.insertAdjacentHTML('beforeend',`<svg class="silk" viewBox="0 0 1000 800" pres
 
 (()=>{const $=id=>document.getElementById(id);
 /* GitHub links per project: paste each exact repo URL below */
-const GH='https://github.com/Athilaaa',REPOS={games:'https://github.com/Athilaaa/Making-LLM-s-Better-at-Games',virality:'https://github.com/Athilaaa/Tiktok-Trend-Analysis'};
+const GH='https://github.com/Athilaaa',REPOS={games:'https://github.com/Athilaaa/Making-LLM-s-Better-at-Games',virality:'https://github.com/Athilaaa/Tiktok-Trend-Analysis',therapify:'https://github.com/Athilaaa/Therapify'};
 document.querySelectorAll('.project').forEach(b=>{const k=b.dataset.project,f=b.querySelector('.project-foot'),a=document.createElement('span');a.className='gh';a.textContent='GITHUB ↗';if(REPOS[k]){a.onclick=e=>{e.stopPropagation();window.open(REPOS[k],'_blank','noopener')};f&&f.insertBefore(a,f.lastElementChild)}b.addEventListener('click',()=>{const m=$('modalGh');if(REPOS[k]){m.href=REPOS[k];m.style.display='inline-block'}else{m.style.display='none'}},true)});
 /* extra simulation layers */
 const sc=$('moodScene');if(sc){let g='';['0','1','∑','λ','✦','π','∇','1','0','✦'].forEach((c,i)=>g+=`<span class="gl" style="left:${6+i*9.5}%;animation-delay:-${(i*1.9)%10}s">${c}</span>`);

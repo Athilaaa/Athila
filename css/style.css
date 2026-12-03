@@ -385,3 +385,14 @@ img,svg,canvas,video{max-width:100%}
 @keyframes toolRoll{to{transform:translateX(-50%)}}
 @media(max-width:560px){.toolstrip{padding:12px 0}.toolstrip .tag{font-size:10px;padding:8px 13px}}
 .toolstrip + .section{border-top:0!important;padding-top:clamp(28px,4.5vw,56px)}
+
+/* compact education panel, equal height with experience */
+.resume-grid{align-items:stretch}
+.resume-grid>.panel{display:flex;flex-direction:column}
+.edu .edu-school{font-size:19px;margin:14px 0 4px}
+.edu .edu-deg{margin:0;font-size:14px;line-height:1.6}
+.edu .edu-yr{font:12px var(--mono);color:#d5b7f5;white-space:nowrap}
+.edu .tagrow{margin-top:14px;gap:6px}
+.edu .edu-rule{height:1px;background:#3b2d47;margin:20px 0 18px}
+.edu .edu-btns{display:flex;flex-wrap:wrap;gap:10px;margin-top:auto;padding-top:18px}
+.edu .edu-btns .btn{display:inline-block}
